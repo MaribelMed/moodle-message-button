@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Botón Mensaje Moodle",
+  "version": "1.0.2",
+  "description": "Añade un botón 'Mensaje' en cada curso del dashboard de Moodle para contactar rápidamente con el profesorado.",
+  "icons": {
+    "16": "assets/icon16.png",
+    "48": "assets/icon48.png",
+    "128": "assets/icon128.png"
+  },
+  "host_permissions": ["https://educacionadistancia.juntadeandalucia.es/*"],
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://educacionadistancia.juntadeandalucia.es/*"],
+      "js": ["content/content_script.js"],
+      "css": ["content/content_style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

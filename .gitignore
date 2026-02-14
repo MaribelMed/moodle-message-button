@@ -1,0 +1,23 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node (si se usa para generar iconos)
+node_modules/
+package-lock.json
+
+# Archivos de empaquetado
+*.zip
+*.crx
+*.pem
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
